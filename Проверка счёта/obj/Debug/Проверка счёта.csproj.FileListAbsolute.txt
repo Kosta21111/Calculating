@@ -1,0 +1,21 @@
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\bin\Debug\Проверка счёта.exe.config
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\bin\Debug\Проверка счёта.exe
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\bin\Debug\Проверка счёта.pdb
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.csproj.AssemblyReference.cache
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\obj\Debug\Проверка_счёта.Form1.resources
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\obj\Debug\Проверка_счёта.Properties.Resources.resources
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.csproj.GenerateResource.cache
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.csproj.CoreCompileInputs.cache
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.exe
+C:\Users\Костя\Desktop\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.pdb
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\bin\Debug\Проверка счёта.exe.config
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\bin\Debug\Проверка счёта.exe
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\bin\Debug\Проверка счёта.pdb
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.csproj.AssemblyReference.cache
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\obj\Debug\Проверка_счёта.Form1.resources
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\obj\Debug\Проверка_счёта.EnterName.resources
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\obj\Debug\Проверка_счёта.Properties.Resources.resources
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.csproj.GenerateResource.cache
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.csproj.CoreCompileInputs.cache
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.exe
+C:\Users\Костя\Desktop\Программки\Проверка счёта\Проверка счёта\obj\Debug\Проверка счёта.pdb
